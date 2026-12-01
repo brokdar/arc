@@ -13,7 +13,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     uv sync --frozen --no-dev
 
 # Runtime stage
-FROM python:3.14-alpine
+FROM python:3.15-alpine
 WORKDIR /app
 
 # bash for scripts, curl for the container healthcheck, tzdata because alpine
